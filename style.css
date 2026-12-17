@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Silkscreen", sans-serif;
+}
+
+:root {
+    --bg-primary: #0e78d5;
+    --bg-secondary: #eaeaea;
+    --txt-primary: #f7f7f7;
+    --txt-secondary: #222222;
+    --icons-bg-primary: tomato;
+    --icon-bg-secondary: #777777;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--bg-primary);
+    padding: 20px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 1200px; 
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch; 
+    gap: 20px; 
+}
+
+.card {
+    flex: 1 1 calc(45% - 20px); 
+    min-width: 280px;
+    max-width: 500px;
+    border: 2px solid white;
+    background-color: var(--bg-secondary);
+    color: var(--txt-secondary);
+    padding: 24px;
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.5); 
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.title {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    word-wrap: break-word;
+}
+
+.icons {
+    margin-top: 12px;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: var(--icons-bg-primary);
+}
+
+.deskripsi {
+    margin-top: 12px;
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+    line-height: 1.5;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: var(--bg-primary);
+    color: var(--txt-primary);
+    transform: rotate(1deg);
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media screen and (max-width: 768px) {
+    .card {
+        flex: 1 1 100%;
+        max-width: 95%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 15px 8px;
+    }
+
+    .card {
+        padding: 18px;
+        max-width: 100%;
+    }
+
+    .btn {
+        padding: 14px;
+        font-size: 1.1rem;
+    }
+}
